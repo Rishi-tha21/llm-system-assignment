@@ -1,0 +1,5 @@
+2026-07-28 09:00:00 INFO pipeline request.start request_id=abc123 query=Summarize the launch plan
+2026-07-28 09:00:00 WARNING pipeline step.timeout request_id=abc123 attempt=1 error=Planner timed out while contacting the retriever
+2026-07-28 09:00:00 INFO pipeline step.retry request_id=abc123 attempt=2 backoff_seconds=0.1
+2026-07-28 09:00:01 WARNING pipeline step.validation_error request_id=abc123 attempt=2 error=Missing fields: confidence
+2026-07-28 09:00:01 INFO pipeline request.complete request_id=abc123 duration_seconds=0.312

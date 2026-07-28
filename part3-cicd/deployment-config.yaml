@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: llm-system-assignment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: llm-system-assignment
+  template:
+    metadata:
+      labels:
+        app: llm-system-assignment
+    spec:
+      containers:
+        - name: app
+          image: ghcr.io/example/llm-system-assignment:latest
+          ports:
+            - containerPort: 8000
+          env:
+            - name: ENVIRONMENT
+              value: staging
+            - name: LOG_LEVEL
+              value: INFO
